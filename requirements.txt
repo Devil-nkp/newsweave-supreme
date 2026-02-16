@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+langchain-groq
+duckduckgo-search
+wikipedia
+pandas
+plotly
+jinja2
+httpx
+pymongo
+dnspython
